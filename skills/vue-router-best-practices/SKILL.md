@@ -1,6 +1,6 @@
 ---
 name: vue-router-best-practices
-description: "Vue Router 4 patterns, navigation guards, route params, and route-component lifecycle interactions."
+description: "Vue Router 4 patterns, navigation guards, route params, and route-component lifecycle interactions. Use when configuring routes, guards, or navigation in a Vue app, or debugging routing behaviour."
 version: 1.0.0
 license: MIT
 author: github.com/vuejs-ai

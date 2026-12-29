@@ -1,6 +1,6 @@
 ---
 name: vue-options-api-best-practices
-description: "Vue 3 Options API style (data(), methods, this context). Each reference shows Options API solution only."
+description: "Vue 3 Options API style (data(), methods, this context). Each reference shows Options API solution only. Use when working in a Vue codebase that uses the Options API, or when the user asks for Options API style code."
 version: 2.0.0
 license: MIT
 author: github.com/vuejs-ai
