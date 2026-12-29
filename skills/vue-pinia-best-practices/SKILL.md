@@ -1,6 +1,6 @@
 ---
 name: vue-pinia-best-practices
-description: "Pinia stores, state management patterns, store setup, and reactivity with stores."
+description: "Pinia stores, state management patterns, store setup, and reactivity with stores. Use when creating, refactoring, or debugging Pinia stores or Vue state management."
 version: 1.0.0
 license: MIT
 author: github.com/vuejs-ai
